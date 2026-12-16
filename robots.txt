@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ahmed-rabie-portfolio-2026.web.app/sitemap.xml

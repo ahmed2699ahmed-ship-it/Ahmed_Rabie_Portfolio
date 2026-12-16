@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="sapphireBg" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#132A4A"/>
+      <stop offset="100%" stop-color="#0B192C"/>
+    </linearGradient>
+    <linearGradient id="sapphireRing" x1="6" y1="6" x2="58" y2="58" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="65%" stop-color="#0EA5E9"/>
+      <stop offset="100%" stop-color="#F59E0B"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="url(#sapphireBg)"/>
+  <rect x="2" y="2" width="60" height="60" rx="14" stroke="url(#sapphireRing)" stroke-width="2.2" stroke-opacity="0.85"/>
+  <path d="M18 45L28 19H33L43 45H37.8L35.6 38.8H25.3L23.1 45H18ZM26.8 34.4H34.1L30.5 24.1L26.8 34.4Z" fill="#F8FAFC"/>
+  <circle cx="48" cy="18" r="4" fill="#F59E0B"/>
+</svg>

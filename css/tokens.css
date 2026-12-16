@@ -1,0 +1,129 @@
+/* ==========================================================================
+   Design Tokens — Dual Theme System
+   Default: Royal Sapphire (#0B192C / #132A4A / #38BDF8 / #F59E0B)
+   Light:   Clean Daylight (#F8FAFC / #FFFFFF / #0284C7 / #D97706)
+   ========================================================================== */
+
+:root,
+[data-theme="sapphire"] {
+  --bg-page: #0B192C;
+  --bg-surface: #132A4A;
+  --bg-surface-soft: rgba(19, 42, 74, 0.72);
+  --bg-card: rgba(19, 42, 74, 0.62);
+  --bg-card-solid: #112542;
+  --bg-input: rgba(11, 25, 44, 0.78);
+  --bg-nav: rgba(11, 25, 44, 0.78);
+  --bg-nav-scrolled: rgba(11, 25, 44, 0.94);
+  --bg-modal: linear-gradient(180deg, #132A4A 0%, #0B192C 100%);
+
+  --accent: #38BDF8;
+  --accent-strong: #0EA5E9;
+  --accent-soft: rgba(56, 189, 248, 0.14);
+  --accent-glow: rgba(56, 189, 248, 0.34);
+
+  --gold: #F59E0B;
+  --gold-light: #FBBF24;
+  --gold-soft: rgba(245, 158, 11, 0.16);
+
+  --emerald: #10B981;
+  --emerald-soft: rgba(16, 185, 129, 0.14);
+  --emerald-text: #6EE7B7;
+  --rose: #F43F5E;
+
+  --text-primary: #F8FAFC;
+  --text-secondary: #DBEAFE;
+  --text-muted: #94A3B8;
+  --text-on-accent: #071526;
+
+  --border-subtle: rgba(148, 163, 184, 0.18);
+  --border-accent: rgba(56, 189, 248, 0.42);
+  --border-gold: rgba(245, 158, 11, 0.48);
+
+  --shadow-card: 0 18px 46px -20px rgba(4, 12, 26, 0.72);
+  --shadow-accent: 0 0 34px -8px rgba(56, 189, 248, 0.35);
+  --shadow-gold: 0 0 34px -8px rgba(245, 158, 11, 0.32);
+
+  --mesh-bg:
+    radial-gradient(920px 520px at 85% -6%, rgba(56, 189, 248, 0.2), transparent 65%),
+    radial-gradient(760px 480px at 10% 34%, rgba(30, 64, 175, 0.22), transparent 62%),
+    radial-gradient(640px 420px at 82% 84%, rgba(245, 158, 11, 0.11), transparent 65%),
+    #0B192C;
+  --grid-line: rgba(148, 163, 184, 0.055);
+  --code-bg: rgba(9, 20, 36, 0.84);
+  --code-text: #DBEAFE;
+  --featured-bg:
+    radial-gradient(640px 320px at 90% 0%, rgba(245, 158, 11, 0.14), transparent 65%),
+    radial-gradient(640px 320px at 10% 100%, rgba(56, 189, 248, 0.16), transparent 65%),
+    rgba(19, 42, 74, 0.78);
+  --price-card-bg: rgba(11, 25, 44, 0.72);
+  --price-popular-bg: linear-gradient(180deg, rgba(245, 158, 11, 0.14) 0%, rgba(11, 25, 44, 0.88) 58%);
+
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 22px;
+  --radius-xl: 28px;
+  --radius-pill: 999px;
+
+  --font-ar: 'Cairo', system-ui, -apple-system, sans-serif;
+  --font-en: 'Inter', system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+
+  --nav-height: 76px;
+  --container-max: 1220px;
+  --transition-fast: 180ms cubic-bezier(0.22, 1, 0.36, 1);
+  --transition-med: 300ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+[data-theme="daylight"] {
+  --bg-page: #F8FAFC;
+  --bg-surface: #FFFFFF;
+  --bg-surface-soft: rgba(255, 255, 255, 0.88);
+  --bg-card: rgba(255, 255, 255, 0.88);
+  --bg-card-solid: #FFFFFF;
+  --bg-input: #F1F5F9;
+  --bg-nav: rgba(248, 250, 252, 0.84);
+  --bg-nav-scrolled: rgba(255, 255, 255, 0.96);
+  --bg-modal: linear-gradient(180deg, #FFFFFF 0%, #F8FAFC 100%);
+
+  --accent: #0284C7;
+  --accent-strong: #0369A1;
+  --accent-soft: rgba(2, 132, 199, 0.1);
+  --accent-glow: rgba(2, 132, 199, 0.22);
+
+  --gold: #D97706;
+  --gold-light: #B45309;
+  --gold-soft: rgba(217, 119, 6, 0.12);
+
+  --emerald: #059669;
+  --emerald-soft: rgba(5, 150, 105, 0.1);
+  --emerald-text: #047857;
+  --rose: #E11D48;
+
+  --text-primary: #0B192C;
+  --text-secondary: #1E3A5F;
+  --text-muted: #475569;
+  --text-on-accent: #FFFFFF;
+
+  --border-subtle: rgba(15, 23, 42, 0.11);
+  --border-accent: rgba(2, 132, 199, 0.38);
+  --border-gold: rgba(217, 119, 6, 0.45);
+
+  --shadow-card: 0 14px 36px -18px rgba(11, 25, 44, 0.14);
+  --shadow-accent: 0 12px 28px -10px rgba(2, 132, 199, 0.22);
+  --shadow-gold: 0 12px 28px -10px rgba(217, 119, 6, 0.2);
+
+  --mesh-bg:
+    radial-gradient(900px 480px at 85% -5%, rgba(56, 189, 248, 0.18), transparent 65%),
+    radial-gradient(700px 440px at 8% 35%, rgba(14, 165, 233, 0.1), transparent 62%),
+    radial-gradient(600px 400px at 85% 85%, rgba(245, 158, 11, 0.09), transparent 65%),
+    #F8FAFC;
+  --grid-line: rgba(11, 25, 44, 0.045);
+  --code-bg: #0B192C;
+  --code-text: #E2E8F0;
+  --featured-bg:
+    radial-gradient(600px 300px at 90% 0%, rgba(245, 158, 11, 0.1), transparent 65%),
+    radial-gradient(600px 300px at 10% 100%, rgba(56, 189, 248, 0.12), transparent 65%),
+    #FFFFFF;
+  --price-card-bg: #F8FAFC;
+  --price-popular-bg: linear-gradient(180deg, rgba(245, 158, 11, 0.11) 0%, #FFFFFF 55%);
+}

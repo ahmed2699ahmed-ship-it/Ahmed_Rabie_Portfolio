@@ -1,0 +1,68 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // Strictly authorize only the owner account via Firebase Authentication
+    // Supports both Google Sign-In and Email/Password Sign-In for ahmed2699ahmed@gmail.com
+    function isOwnerAdmin() {
+      return request.auth != null && (
+        request.auth.token.admin == true ||
+        request.auth.token.email == 'ahmed2699ahmed@gmail.com'
+      );
+    }
+
+    // 1. Software Store Orders:
+    //    - Public visitors may CREATE validated orders only
+    //    - No public read/update/delete to protect customer privacy
+    match /orders/{orderDocId} {
+      allow create: if
+        request.resource.data.keys().hasAll([
+          'orderId', 'systemName', 'planName', 'price',
+          'fullName', 'company', 'whatsapp', 'paymentMethod', 'status'
+        ]) &&
+        request.resource.data.orderId is string &&
+        request.resource.data.orderId.matches('^ORD-[0-9]{4}-[0-9]{4}$') &&
+        request.resource.data.fullName is string &&
+        request.resource.data.fullName.size() >= 2 &&
+        request.resource.data.fullName.size() <= 120 &&
+        request.resource.data.whatsapp is string &&
+        request.resource.data.whatsapp.size() >= 8 &&
+        request.resource.data.whatsapp.size() <= 25 &&
+        request.resource.data.status == 'جديد';
+
+      allow read, update, delete: if isOwnerAdmin();
+    }
+
+    // 2. Custom Software Inquiries:
+    //    - Public visitors may CREATE validated inquiries only
+    match /inquiries/{inquiryDocId} {
+      allow create: if
+        request.resource.data.keys().hasAll([
+          'name', 'phone', 'projectType', 'budget', 'timeline', 'details', 'status'
+        ]) &&
+        request.resource.data.name is string &&
+        request.resource.data.name.size() >= 2 &&
+        request.resource.data.name.size() <= 120 &&
+        request.resource.data.phone is string &&
+        request.resource.data.phone.size() >= 8 &&
+        request.resource.data.details is string &&
+        request.resource.data.details.size() >= 5 &&
+        request.resource.data.details.size() <= 2000 &&
+        request.resource.data.status == 'جديد';
+
+      allow read, update, delete: if isOwnerAdmin();
+    }
+
+    // 3. Dynamic Store Projects:
+    //    - Public read for storefront display; owner-only writes
+    match /projects/{projectDocId} {
+      allow read: if true;
+      allow create, update, delete: if isOwnerAdmin();
+    }
+
+    // Deny all other paths by default
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}

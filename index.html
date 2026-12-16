@@ -1,0 +1,1377 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="sapphire">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0B192C" />
+
+  <!-- Primary SEO Meta Tags -->
+  <title>م. أحمد ربيع | Ahmed Rabie — مهندس الأنظمة السحابية ومتجر البرمجيات</title>
+  <meta name="description" content="م. أحمد ربيع (Ahmed Rabie) — مطور أنظمة سحابية وتطبيقات ويب عالية الأداء. استكشف نظام مِيزان (MIZAN OS) السحابي لإدارة المخازن والمطاعم والفواتير، واطلب تطوير نظامك أو موقعك الخاص." />
+  <meta name="keywords" content="أحمد ربيع, Ahmed Rabie, مطور أنظمة سحابية, نظام ميزان, MIZAN OS, Firebase, Full-Stack Developer, تصميم مواقع, أنظمة إدارة المطاعم والمخازن" />
+  <meta name="author" content="Eng. Ahmed Rabie" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://ahmed-rabie-portfolio-2026.web.app/" />
+
+  <!-- Open Graph / Social SEO -->
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="ar_EG" />
+  <meta property="og:locale:alternate" content="en_US" />
+  <meta property="og:title" content="م. أحمد ربيع | Ahmed Rabie — مهندس الأنظمة السحابية ونظام مِيزان" />
+  <meta property="og:description" content="أحوّل أفكار الأعمال إلى أنظمة سحابية ذكية ومواقع عالية الأداء تدير مشروعك وتضاعف أرباحك." />
+  <meta property="og:url" content="https://ahmed-rabie-portfolio-2026.web.app/" />
+  <meta property="og:image" content="https://ahmed-rabie-portfolio-2026.web.app/assets/icon-512.svg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="م. أحمد ربيع | Ahmed Rabie — Full-Stack & Cloud Systems" />
+  <meta name="twitter:description" content="استكشف نظام مِيزان السحابي (MIZAN OS) وخدمات تطوير الأنظمة والمواقع المخصصة." />
+
+  <!-- Structured Data (JSON-LD) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Ahmed Rabie",
+    "alternateName": "م. أحمد ربيع",
+    "jobTitle": "Full-Stack Developer & Cloud Systems Architect",
+    "email": "mailto:ahmed2699ahmed@gmail.com",
+    "telephone": "+201221589814",
+    "url": "https://ahmed-rabie-portfolio-2026.web.app/"
+  }
+  </script>
+
+  <!-- Icons & Manifest -->
+  <link rel="manifest" href="manifest.json" />
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="apple-touch-icon" href="assets/icon-512.svg" />
+
+  <!-- Fonts: Cairo (AR) + Inter (EN) + JetBrains Mono (Code) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Organized Stylesheets (Cache-Busted ?v=7) -->
+  <link rel="stylesheet" href="css/tokens.css?v=7" />
+  <link rel="stylesheet" href="css/styles.css?v=7" />
+</head>
+<body>
+  <div class="bg-canvas" aria-hidden="true"></div>
+  <div class="bg-grid" aria-hidden="true"></div>
+
+  <!-- =========================================================
+       Sticky Glass Navbar + Theme & Language Switchers
+       ========================================================= -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <div class="brand-wrap">
+        <button
+          type="button"
+          class="avatar-3d-btn js-open-photo-lightbox"
+          id="navAvatarBtn"
+          onclick="window.openPhotoLightbox(event)"
+          data-tilt-3d
+          data-tilt-max="14"
+          data-tooltip="اضغط للتكبير"
+          aria-label="عرض الصورة الشخصية للمهندس أحمد ربيع بالتكبير ثلاثي الأبعاد"
+        >
+          <span class="avatar-3d-inner">
+            <img src="ahmed-rabie.jpg?v=7" alt="م. أحمد ربيع" width="48" height="48" decoding="async" fetchpriority="high" />
+          </span>
+        </button>
+        <a href="#home" class="brand" aria-label="Home - Eng. Ahmed Rabie">
+          <span class="brand-text">
+            <span class="brand-ar" data-i18n="brandAr">م. أحمد ربيع</span>
+            <span class="brand-en" data-i18n="brandEn">Ahmed Rabie</span>
+          </span>
+        </a>
+      </div>
+
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-links">
+          <li><a href="#home" class="active" data-i18n="navHome">الرئيسية</a></li>
+          <li><a href="#about" data-i18n="navAbout">عنّي والمهارات</a></li>
+          <li><a href="#store" data-i18n="navStore">نظام مِيزان</a></li>
+          <li><a href="#services" data-i18n="navServices">الخدمات</a></li>
+          <li><a href="#process" data-i18n="navProcess">مراحل العمل</a></li>
+          <li><a href="#faq" data-i18n="navFaq">الأسئلة الشائعة</a></li>
+          <li><a href="#contact" data-i18n="navContact">تواصل معي</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-controls">
+        <!-- Theme Toggle (Royal Sapphire <-> Clean Daylight) -->
+        <button type="button" class="icon-pill-btn" id="themeToggleBtn" aria-label="تبديل المظهر" title="تبديل الوضع الملكي / النهاري">
+          <svg id="themeIconSun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+          <svg id="themeIconMoon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:none;"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+        </button>
+
+        <!-- Language Toggle (AR <-> EN) -->
+        <button type="button" class="icon-pill-btn mono" id="langToggleBtn" aria-label="Switch Language">EN</button>
+
+        <a href="#contact" class="btn btn-primary btn-sm nav-cta-desktop" data-i18n="navCta">اطلب مشروعك</a>
+
+        <!-- Mobile Menu Button -->
+        <button type="button" class="icon-pill-btn" id="menuToggle" aria-label="فتح القائمة" aria-expanded="false">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+            <line x1="3" y1="6" x2="21" y2="6" />
+            <line x1="3" y1="12" x2="21" y2="12" />
+            <line x1="3" y1="18" x2="21" y2="18" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Slide-In Drawer -->
+  <div class="mobile-drawer-backdrop" id="mobileDrawerBackdrop" aria-hidden="true"></div>
+  <aside class="mobile-drawer" id="mobileDrawer" aria-label="Mobile Navigation" aria-hidden="true">
+    <div class="drawer-header">
+      <div class="brand">
+        <span class="brand-icon"><img src="assets/favicon.svg" alt="Ahmed Rabie" width="38" height="38" /></span>
+        <span class="brand-text">
+          <span class="brand-ar" data-i18n="brandAr">م. أحمد ربيع</span>
+          <span class="brand-en" data-i18n="brandEn">Ahmed Rabie</span>
+        </span>
+      </div>
+      <button type="button" class="drawer-close" id="drawerCloseBtn" aria-label="إغلاق">×</button>
+    </div>
+
+    <a href="#home" class="drawer-link" data-i18n="navHome">الرئيسية</a>
+    <a href="#about" class="drawer-link" data-i18n="navAbout">عنّي والمهارات</a>
+    <a href="#store" class="drawer-link" data-i18n="navStore">نظام مِيزان</a>
+    <a href="#services" class="drawer-link" data-i18n="navServices">الخدمات</a>
+    <a href="#process" class="drawer-link" data-i18n="navProcess">مراحل العمل</a>
+    <a href="#faq" class="drawer-link" data-i18n="navFaq">الأسئلة الشائعة</a>
+    <a href="#contact" class="drawer-link" data-i18n="navContact">تواصل معي</a>
+
+    <div class="drawer-footer">
+      <a href="#store" class="btn btn-primary btn-block" data-i18n="heroBtnMizan">استكشف نظام مِيزان</a>
+      <a href="https://wa.me/201221589814" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp btn-block">
+        WhatsApp: 01221589814
+      </a>
+    </div>
+  </aside>
+
+  <main>
+    <!-- =========================================================
+         1. Hero Section (Dynamic 3D Geometric Scene + 3D MIZAN Showcase)
+         ========================================================= -->
+    <section class="hero" id="home">
+      <canvas class="hero-3d-canvas" id="hero3dCanvas" aria-hidden="true"></canvas>
+      <!-- Cinematic 3D Falling Letters: AHMED RABIE -->
+      <div class="hero-falling-letters" aria-hidden="true">
+        <span class="falling-letter" style="--x:6%; --size:3.1rem; --dur:15s; --delay:-1s; --drift:20px;">A</span>
+        <span class="falling-letter falling-letter--gold" style="--x:15%; --size:2.4rem; --dur:18s; --delay:-5s; --drift:-18px;">H</span>
+        <span class="falling-letter" style="--x:25%; --size:3.4rem; --dur:16s; --delay:-9s; --drift:24px;">M</span>
+        <span class="falling-letter falling-letter--gold" style="--x:35%; --size:2.5rem; --dur:14s; --delay:-3s; --drift:-14px;">E</span>
+        <span class="falling-letter" style="--x:46%; --size:2.9rem; --dur:17s; --delay:-11s; --drift:18px;">D</span>
+        <span class="falling-letter falling-letter--gold" style="--x:57%; --size:3.2rem; --dur:15s; --delay:-6s; --drift:-22px;">R</span>
+        <span class="falling-letter" style="--x:67%; --size:2.6rem; --dur:19s; --delay:-2s; --drift:16px;">A</span>
+        <span class="falling-letter falling-letter--gold" style="--x:76%; --size:3.0rem; --dur:16s; --delay:-12s; --drift:-16px;">B</span>
+        <span class="falling-letter" style="--x:85%; --size:2.4rem; --dur:14s; --delay:-7s; --drift:20px;">I</span>
+        <span class="falling-letter falling-letter--gold" style="--x:93%; --size:2.9rem; --dur:17s; --delay:-4s; --drift:-18px;">E</span>
+      </div>
+      <div class="container">
+        <div class="hero-grid">
+          <div>
+            <div class="availability-badge">
+              <span class="pulse-dot" aria-hidden="true"></span>
+              <span data-i18n="heroBadge">متاح لتطوير الأنظمة السحابية والمواقع عالية الأداء</span>
+            </div>
+
+            <h1 class="hero-title">
+              <span data-i18n="heroTitlePrefix">أحوّل أفكار الأعمال إلى </span>
+              <span class="text-gradient" data-i18n="heroTitleAccent">أنظمة سحابية ذكية ومواقع عالية الأداء</span>
+              <span data-i18n="heroTitleSuffix"> تدير مشروعك وتضاعف أرباحك</span>
+            </h1>
+
+            <p class="hero-bio">
+              <span data-i18n="heroBio">م. أحمد ربيع — مهندس برمجيات ومطور أنظمة سحابية وتطبيقات ويب متكاملة، أساعد أصحاب الشركات والمطاعم والأنشطة التجارية على تحويل عملياتهم إلى أنظمة رقمية سريعة وآمنة وقابلة للتوسع.</span>
+              <br />
+              <span class="role-tag">Full-Stack &amp; Cloud Systems Architect</span>
+            </p>
+
+            <div class="hero-actions">
+              <a href="#store" class="btn btn-primary btn-lg" data-i18n="heroBtnMizan">استكشف نظام مِيزان</a>
+              <a href="#contact" class="btn btn-glass btn-lg" data-i18n="heroBtnCustom">اطلب مشروعك الخاص</a>
+            </div>
+          </div>
+
+          <!-- Hero 3D Glassmorphism Showcase Card: MIZAN OS Identity & Logo -->
+          <div class="glass-card showcase-3d hero-mizan-card" id="heroMizanShowcase" data-tilt-3d data-tilt-max="7">
+            <div class="badge-row" style="justify-content:center; margin-bottom:0;">
+              <span class="badge badge-gold">★ Flagship Cloud System</span>
+              <span class="mizan-3d-live-tag">
+                <span class="pulse-dot" aria-hidden="true"></span>
+                Live Cloud
+              </span>
+            </div>
+
+            <div class="mizan-logo-orb">
+              <img src="assets/mizan-logo.svg?v=7" alt="شعار نظام مِيزان MIZAN OS" width="114" height="114" decoding="async" />
+            </div>
+
+            <div>
+              <h2 class="hero-mizan-title">نظام مِيزان <span class="mono" style="color:var(--gold-light);">(MIZAN OS)</span></h2>
+              <p class="hero-mizan-desc">النظام السحابي المتكامل لإدارة المخازن والمطاعم والفواتير</p>
+            </div>
+
+            <div class="mizan-3d-footer" style="width:100%;">
+              <a href="https://mizan-os-system.web.app" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
+                جرّب مِيزان (7 أيام)
+              </a>
+              <a href="#store" class="btn btn-outline-accent btn-sm">
+                الباقات والأسعار
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Interactive Value Pillars (All Clickable) -->
+        <div class="hero-pillars">
+          <a href="#store" class="glass-card hover-lift pillar-item">
+            <div class="pillar-icon pillar-icon--gold">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+            </div>
+            <div>
+              <div class="pillar-title" data-i18n="pillar1Title">نظام مِيزان السحابي</div>
+              <div class="pillar-sub" data-i18n="pillar1Sub">منتج جاهز ومنشور للتشغيل الفوري</div>
+            </div>
+          </a>
+
+          <a href="#about" class="glass-card hover-lift pillar-item">
+            <div class="pillar-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            </div>
+            <div>
+              <div class="pillar-title" data-i18n="pillar2Title">بنية سحابية آمنة</div>
+              <div class="pillar-sub" data-i18n="pillar2Sub">حماية بيانات وقواعد أمان صارمة</div>
+            </div>
+          </a>
+
+          <a href="#services" class="glass-card hover-lift pillar-item">
+            <div class="pillar-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="2" width="14" height="20" rx="2"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg>
+            </div>
+            <div>
+              <div class="pillar-title" data-i18n="pillar3Title">تجاوب 100% للموبايل</div>
+              <div class="pillar-sub" data-i18n="pillar3Sub">تجربة سريعة على جميع الشاشات</div>
+            </div>
+          </a>
+
+          <a href="#contact" class="glass-card hover-lift pillar-item">
+            <div class="pillar-icon pillar-icon--gold">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            </div>
+            <div>
+              <div class="pillar-title" data-i18n="pillar4Title">تواصل ودعم مباشر</div>
+              <div class="pillar-sub" data-i18n="pillar4Sub">متابعة هندسية خطوة بخطوة</div>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         2. About & Tech Stack (4 Interactive 3D Flip Cards)
+         ========================================================= -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker" data-i18n="aboutKicker">عنّي والمهارات التقنية</span>
+          <h2 class="section-title">
+            <span data-i18n="aboutTitle">هندسة برمجيات حديثة </span>
+            <span class="text-gradient" data-i18n="aboutTitleAccent">بأدوات إنتاجية موثوقة</span>
+          </h2>
+          <p class="section-subtitle" data-i18n="aboutSubtitle">
+            أركز على كتابة كود نظيف، واجهات سريعة، وقواعد بيانات سحابية محمية — اضغط على أي بطاقة لاستعراض التفاصيل والمخرجات.
+          </p>
+        </div>
+
+        <div class="glass-card about-banner reveal">
+          <p data-i18n="aboutBanner">
+            أعمل كمطور Full-Stack ومهندس أنظمة سحابية، أجمع بين التصميم العصري وسرعة الأداء والأمان العملي. سواء كنت تحتاج نظاماً سحابياً جاهزاً مثل مِيزان (MIZAN OS) أو تطويراً مخصصاً بالكامل لشركتك، أضمن لك تسليماً منظماً وكوداً قابلاً للتوسع.
+          </p>
+        </div>
+
+        <div class="skills-grid">
+          <!-- Flip Card 1: Frontend -->
+          <div class="flip-card reveal" tabindex="0" role="button" aria-pressed="false">
+            <div class="flip-card-inner">
+              <div class="flip-face flip-front">
+                <div class="skill-card-head">
+                  <div class="skill-icon">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+                  </div>
+                  <div>
+                    <h3 data-i18n="skill1Title">تطوير الواجهات</h3>
+                    <span class="skill-en-sub">Frontend Development</span>
+                  </div>
+                </div>
+                <p data-i18n="skill1Desc">بناء واجهات مستخدم عصرية سريعة التحميل ومتجاوبة بالكامل على الهواتف والشاشات الكبيرة.</p>
+                <div class="skill-pills">
+                  <span class="skill-pill skill-pill--accent">HTML5</span>
+                  <span class="skill-pill skill-pill--accent">CSS3</span>
+                  <span class="skill-pill skill-pill--accent">ES6+ JavaScript</span>
+                  <span class="skill-pill skill-pill--gold">Responsive UI/UX</span>
+                </div>
+                <div class="flip-hint"><span>اضغط للتفاصيل</span><span>↻</span></div>
+              </div>
+              <div class="flip-face flip-back">
+                <div>
+                  <div class="flip-back-head">
+                    <span class="flip-back-title">أبرز ما يتم تنفيذه وتسليمه للعميل</span>
+                    <span class="flip-back-close" aria-hidden="true">عودة ↺</span>
+                  </div>
+                  <ul class="deliverables-list">
+                    <li>واجهات عربية وإنجليزية (RTL/LTR) متجاوبة 100% للموبايل</li>
+                    <li>أنظمة ألوان مزدوجة وحركات تفاعلية ناعمة عالية السرعة</li>
+                    <li>نماذج تواصل وحجز ذكية مربوطة بالواتساب والإشعارات</li>
+                    <li>هيكلة Semantic HTML5 محسّنة لنتائج محركات البحث SEO</li>
+                  </ul>
+                </div>
+                <button type="button" class="btn btn-primary btn-sm btn-block js-request-service" data-service="موقع شركة تعريفي">
+                  اطلب هذه الخدمة الآن
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Flip Card 2: Cloud & Databases -->
+          <div class="flip-card reveal" tabindex="0" role="button" aria-pressed="false">
+            <div class="flip-card-inner">
+              <div class="flip-face flip-front">
+                <div class="skill-card-head">
+                  <div class="skill-icon">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/></svg>
+                  </div>
+                  <div>
+                    <h3 data-i18n="skill2Title">السحابة وقواعد البيانات</h3>
+                    <span class="skill-en-sub">Cloud &amp; Databases</span>
+                  </div>
+                </div>
+                <p data-i18n="skill2Desc">تصميم قواعد بيانات سحابية لحظية وآمنة مع إدارة المصادقة وأتمتة بيانات الأعمال.</p>
+                <div class="skill-pills">
+                  <span class="skill-pill skill-pill--accent">Firebase Hosting</span>
+                  <span class="skill-pill skill-pill--accent">Cloud Firestore</span>
+                  <span class="skill-pill skill-pill--accent">Firebase Auth</span>
+                  <span class="skill-pill skill-pill--gold">Google Apps Script</span>
+                </div>
+                <div class="flip-hint"><span>اضغط للتفاصيل</span><span>↻</span></div>
+              </div>
+              <div class="flip-face flip-back">
+                <div>
+                  <div class="flip-back-head">
+                    <span class="flip-back-title">أبرز ما يتم تنفيذه وتسليمه للعميل</span>
+                    <span class="flip-back-close" aria-hidden="true">عودة ↺</span>
+                  </div>
+                  <ul class="deliverables-list">
+                    <li>قواعد بيانات Cloud Firestore لحظية قابلة للتوسع</li>
+                    <li>أنظمة مصادقة وصلاحيات موظفين عبر Firebase Auth</li>
+                    <li>أتمتة التقارير والربط المباشر مع Google Sheets</li>
+                    <li>نشر فوري وآمن على Firebase Hosting بشهادة SSL</li>
+                  </ul>
+                </div>
+                <button type="button" class="btn btn-primary btn-sm btn-block js-request-service" data-service="نظام سحابي مخصص (SaaS / POS / ERP)">
+                  اطلب هذه الخدمة الآن
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Flip Card 3: Programming & Systems -->
+          <div class="flip-card reveal" tabindex="0" role="button" aria-pressed="false">
+            <div class="flip-card-inner">
+              <div class="flip-face flip-front">
+                <div class="skill-card-head">
+                  <div class="skill-icon skill-icon--gold">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+                  </div>
+                  <div>
+                    <h3 data-i18n="skill3Title">البرمجة والأنظمة</h3>
+                    <span class="skill-en-sub">Programming &amp; Systems</span>
+                  </div>
+                </div>
+                <p data-i18n="skill3Desc">هندسة منطق الأنظمة، إدارة الإصدارات الاحترافية، والحاويات وبيئات التشغيل المستقرة.</p>
+                <div class="skill-pills">
+                  <span class="skill-pill">C++</span>
+                  <span class="skill-pill">Python</span>
+                  <span class="skill-pill skill-pill--accent">Git &amp; GitHub</span>
+                  <span class="skill-pill skill-pill--accent">Docker</span>
+                  <span class="skill-pill">Linux</span>
+                </div>
+                <div class="flip-hint"><span>اضغط للتفاصيل</span><span>↻</span></div>
+              </div>
+              <div class="flip-face flip-back">
+                <div>
+                  <div class="flip-back-head">
+                    <span class="flip-back-title">أبرز ما يتم تنفيذه وتسليمه للعميل</span>
+                    <span class="flip-back-close" aria-hidden="true">عودة ↺</span>
+                  </div>
+                  <ul class="deliverables-list">
+                    <li>بناء أنظمة خلفية وأدوات أتمتة سريعة بـ Python و C++</li>
+                    <li>تغليف ونشر الأنظمة في حاويات Docker مستقرة على السحابة</li>
+                    <li>إدارة كاملة للكود والإصدارات عبر Git &amp; GitHub</li>
+                    <li>توثيق هندسي واضح يسهّل صيانة وتطوير المشروع مستقبلاً</li>
+                  </ul>
+                </div>
+                <button type="button" class="btn btn-primary btn-sm btn-block js-request-service" data-service="نظام سحابي مخصص (SaaS / POS / ERP)">
+                  اطلب هذه الخدمة الآن
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Flip Card 4: Security & Testing -->
+          <div class="flip-card reveal" tabindex="0" role="button" aria-pressed="false">
+            <div class="flip-card-inner">
+              <div class="flip-face flip-front">
+                <div class="skill-card-head">
+                  <div class="skill-icon skill-icon--gold">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
+                  </div>
+                  <div>
+                    <h3 data-i18n="skill4Title">الأمان والاختبار</h3>
+                    <span class="skill-en-sub">Security &amp; Testing</span>
+                  </div>
+                </div>
+                <p data-i18n="skill4Desc">تأمين قواعد البيانات والهيدرز، الفحص الأمني، واختبارات التحمل والجودة الآلية.</p>
+                <div class="skill-pills">
+                  <span class="skill-pill skill-pill--gold">Firestore Security Rules</span>
+                  <span class="skill-pill skill-pill--accent">Security Headers</span>
+                  <span class="skill-pill">Kali Linux Recon</span>
+                  <span class="skill-pill skill-pill--accent">k6 Load Testing</span>
+                  <span class="skill-pill">Playwright</span>
+                  <span class="skill-pill">ESLint</span>
+                </div>
+                <div class="flip-hint"><span>اضغط للتفاصيل</span><span>↻</span></div>
+              </div>
+              <div class="flip-face flip-back">
+                <div>
+                  <div class="flip-back-head">
+                    <span class="flip-back-title">أبرز ما يتم تنفيذه وتسليمه للعميل</span>
+                    <span class="flip-back-close" aria-hidden="true">عودة ↺</span>
+                  </div>
+                  <ul class="deliverables-list">
+                    <li>تأمين قواعد Firestore وعزل بيانات كل عميل وشركة بالكامل</li>
+                    <li>تفعيل هيدرز الحماية (HSTS, X-Frame-Options, CSP)</li>
+                    <li>فحص المسارات الحساسة واختبارات ضغط حقيقية عبر k6</li>
+                    <li>اختبارات آلية شاملة عبر Playwright وتدقيق الكود بـ ESLint</li>
+                  </ul>
+                </div>
+                <button type="button" class="btn btn-primary btn-sm btn-block js-request-service" data-service="تحسين الأداء والأمان">
+                  اطلب هذه الخدمة الآن
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         3. Featured System — MIZAN OS (Zero-Latency) + Silent Dynamic Firestore Projects
+         ========================================================= -->
+    <section class="section" id="store">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker section-kicker--gold" data-i18n="storeKicker">الأنظمة الجاهزة والمشاريع المنشورة</span>
+          <h2 class="section-title">
+            <span data-i18n="storeTitle">الأنظمة والمشاريع </span>
+            <span class="text-gradient" data-i18n="storeTitleAccent">السحابية الجاهزة</span>
+          </h2>
+          <p class="section-subtitle" data-i18n="storeSubtitle">
+            استكشف الأنظمة المنشورة وجرّبها مجاناً واختر الباقة الأنسب لنشاطك مع تفعيل فوري ودعم فني مباشر.
+          </p>
+        </div>
+
+        <!-- Zero-Latency Flagship Product: MIZAN OS (3D Tilt & Specular Glow) -->
+        <article class="glass-card showcase-3d hover-lift--gold featured-product reveal" id="mizanFeaturedCard" data-tilt-3d data-tilt-max="3">
+          <div class="featured-top">
+            <div>
+              <div class="badge-row">
+                <span class="badge badge-gold" data-i18n="mizanBadge1">★ المنتج الرئيسي الجاهز</span>
+                <span class="badge badge-accent mono" data-i18n="mizanBadge2">Cloud SaaS</span>
+                <span class="badge badge-emerald mono">MIZAN OS</span>
+              </div>
+              <h3 class="product-title" data-i18n="mizanTitle">نظام مِيزان (MIZAN OS) — الإدارة السحابية للمخازن والمطاعم والفواتير</h3>
+              <p class="product-desc" data-i18n="mizanDesc">
+                منصة سحابية متكاملة مصممة لأصحاب المطاعم والكافيهات والمتاجر للتحكم اللحظي في المبيعات، المخزون، الموظفين، والأرباح من أي جهاز.
+              </p>
+            </div>
+
+            <a
+              href="https://mizan-os-system.web.app"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-outline-accent btn-lg"
+            >
+              <span data-i18n="mizanTrialBtn">جرّب النظام مجاناً (7 أيام)</span>
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+            </a>
+          </div>
+
+          <!-- Problem Solved Box -->
+          <div class="problem-solution-box">
+            <strong data-i18n="mizanProblemLabel">المشكلة التي يحلها النظام: </strong>
+            <span data-i18n="mizanProblemText">يقضي على تشتت الدفاتر، أخطاء الفواتير، عجز المخزون المفاجئ، وصعوبة متابعة الموظفين والأرباح اليومية، عبر لوحة تحكم سحابية واحدة سريعة ومنظمة.</span>
+          </div>
+
+          <!-- Real Cloud Features -->
+          <div class="features-chips">
+            <div class="feature-chip">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"/></svg>
+              <span data-i18n="mizanFeat1">مزامنة سحابية لحظية عبر Cloud Firestore من أي جهاز</span>
+            </div>
+            <div class="feature-chip">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/></svg>
+              <span data-i18n="mizanFeat2">تعدد الموظفين والصلاحيات الذكية بكود الشركة</span>
+            </div>
+            <div class="feature-chip">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M3 5v14"/><path d="M8 5v14"/><path d="M12 5v14"/><path d="M17 5v14"/><path d="M21 5v14"/></svg>
+              <span data-i18n="mizanFeat3">دعم قارئ الباركود السريع ونقاط البيع POS</span>
+            </div>
+            <div class="feature-chip">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="6 9 6 2 18 2 18 9"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>
+              <span data-i18n="mizanFeat4">طباعة إيصالات وفواتير حرارية احترافية</span>
+            </div>
+            <div class="feature-chip">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg>
+              <span data-i18n="mizanFeat5">تقارير دقيقة للأرباح الصافية والنواقص والهالك</span>
+            </div>
+            <div class="feature-chip">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+              <span data-i18n="mizanFeat6">حماية سحابية متقدمة وعزل كامل لبيانات كل شركة</span>
+            </div>
+          </div>
+
+          <!-- 3 Pricing Tiers (Updated Prices: 850 / 7,500 / 16,500 EGP) -->
+          <div class="pricing-grid">
+            <div class="price-card">
+              <div>
+                <div class="price-tier" data-i18n="tier1Name">الباقة الشهرية</div>
+                <div class="price-amount">
+                  <span class="price-number">850</span>
+                  <span class="price-unit" data-i18n="tier1Unit">ج.م / شهرياً</span>
+                </div>
+                <p class="price-note" data-i18n="tier1Note">شاملة التحديثات المستمرة والدعم الفني المباشر دون التزام طويل الأجل.</p>
+              </div>
+              <button
+                type="button"
+                class="btn btn-outline-accent btn-block js-order-btn"
+                data-system="نظام مِيزان (MIZAN OS)"
+                data-plan="الباقة الشهرية"
+                data-price="850 ج.م / شهرياً"
+                data-i18n="orderBtn"
+              >
+                اشترك / اطلب النظام الآن
+              </button>
+            </div>
+
+            <div class="price-card price-card--popular">
+              <span class="popular-ribbon" data-i18n="tier2Ribbon">الأكثر طلباً — وفر 26%</span>
+              <div>
+                <div class="price-tier" data-i18n="tier2Name">الباقة السنوية</div>
+                <div class="price-amount">
+                  <span class="price-number">7,500</span>
+                  <span class="price-unit" data-i18n="tier2Unit">ج.م / سنوياً</span>
+                </div>
+                <p class="price-note" data-i18n="tier2Note">أفضل قيمة للمطاعم والمتاجر مع إعداد أولي وأولوية في الدعم الفني طوال العام.</p>
+              </div>
+              <button
+                type="button"
+                class="btn btn-gold btn-block js-order-btn"
+                data-system="نظام مِيزان (MIZAN OS)"
+                data-plan="الباقة السنوية (الأكثر طلباً - وفر 26%)"
+                data-price="7,500 ج.م / سنوياً"
+                data-i18n="orderBtn"
+              >
+                اشترك / اطلب النظام الآن
+              </button>
+            </div>
+
+            <div class="price-card">
+              <div>
+                <div class="price-tier" data-i18n="tier3Name">ترخيص مدى الحياة لنشاط واحد</div>
+                <div class="price-amount">
+                  <span class="price-number">16,500</span>
+                  <span class="price-unit" data-i18n="tier3Unit">ج.م (مرة واحدة)</span>
+                </div>
+                <p class="price-note" data-i18n="tier3Note">امتلاك كامل للنظام لنشاطك التجاري بدفعة واحدة بدون أي اشتراكات متكررة.</p>
+              </div>
+              <button
+                type="button"
+                class="btn btn-primary btn-block js-order-btn"
+                data-system="نظام مِيزان (MIZAN OS)"
+                data-plan="ترخيص مدى الحياة لنشاط واحد"
+                data-price="16,500 ج.م (دفعة واحدة)"
+                data-i18n="orderBtn"
+              >
+                اشترك / اطلب النظام الآن
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Additional Dynamic Projects from Firestore (Silently populated when added via Admin Dashboard) -->
+        <div class="store-grid" id="storeGrid"></div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         4. Services Section (5 Interactive 3D Flip Cards)
+         ========================================================= -->
+    <section class="section" id="services">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker" data-i18n="servicesKicker">الخدمات الهندسية</span>
+          <h2 class="section-title">
+            <span data-i18n="servicesTitle">حلول رقمية متكاملة </span>
+            <span class="text-gradient" data-i18n="servicesTitleAccent">لنمو مشروعك</span>
+          </h2>
+          <p class="section-subtitle" data-i18n="servicesSubtitle">
+            اضغط على أي خدمة لاستعراض أبرز المخرجات والتفاصيل التي يتم تسليمها لك وطلبها مباشرة.
+          </p>
+        </div>
+
+        <div class="services-grid">
+          <!-- Service Flip Card 1 -->
+          <div class="flip-card reveal" tabindex="0" role="button" aria-pressed="false">
+            <div class="flip-card-inner">
+              <div class="flip-face flip-front">
+                <div class="skill-icon">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"/></svg>
+                </div>
+                <h3 data-i18n="srv1Title">تطوير الأنظمة السحابية المخصصة</h3>
+                <p data-i18n="srv1Desc">بناء أنظمة إدارة أعمال (ERP / POS / SaaS) مخصصة بالكامل لتناسب دورة عمل شركتك بدقة.</p>
+                <div class="flip-hint"><span>اضغط للتفاصيل</span><span>↻</span></div>
+              </div>
+              <div class="flip-face flip-back">
+                <div>
+                  <div class="flip-back-head">
+                    <span class="flip-back-title">أبرز ما يتم تنفيذه وتسليمه للعميل</span>
+                    <span class="flip-back-close" aria-hidden="true">عودة ↺</span>
+                  </div>
+                  <ul class="deliverables-list">
+                    <li>قاعدة بيانات سحابية لحظية (Cloud Firestore) وتعدد فروع</li>
+                    <li>صلاحيات موظفين وإدارة فواتير ومخزون وتقارير أرباح ذكية</li>
+                    <li>ربط مباشر بالإشعارات والواتساب وطباعة الإيصالات</li>
+                    <li>تأمين كامل لبيانات الشركة ونسخ احتياطي موثوق</li>
+                  </ul>
+                </div>
+                <button type="button" class="btn btn-gold btn-sm btn-block js-request-service" data-service="نظام سحابي مخصص (SaaS / POS / ERP)">
+                  اطلب هذه الخدمة الآن
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Service Flip Card 2 -->
+          <div class="flip-card reveal" tabindex="0" role="button" aria-pressed="false">
+            <div class="flip-card-inner">
+              <div class="flip-face flip-front">
+                <div class="skill-icon">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="16" rx="2"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+                </div>
+                <h3 data-i18n="srv2Title">مواقع الشركات التعريفية</h3>
+                <p data-i18n="srv2Desc">مواقع احترافية سريعة ومحسّنة لمحركات البحث (SEO) تعكس هوية علامتك وتجذب العملاء.</p>
+                <div class="flip-hint"><span>اضغط للتفاصيل</span><span>↻</span></div>
+              </div>
+              <div class="flip-face flip-back">
+                <div>
+                  <div class="flip-back-head">
+                    <span class="flip-back-title">أبرز ما يتم تنفيذه وتسليمه للعميل</span>
+                    <span class="flip-back-close" aria-hidden="true">عودة ↺</span>
+                  </div>
+                  <ul class="deliverables-list">
+                    <li>تصميم عصري ثنائي اللغة (عربي/إنجليزي) متجاوب للموبايل</li>
+                    <li>تهيئة SEO كاملة (Meta, Open Graph, Sitemap)</li>
+                    <li>نماذج تواصل وحجز ذكية مربوطة مباشرة بواتساب الشركة</li>
+                    <li>سرعة تحميل فائقة وربط الدومين الخاص مع شهادة SSL</li>
+                  </ul>
+                </div>
+                <button type="button" class="btn btn-gold btn-sm btn-block js-request-service" data-service="موقع شركة تعريفي">
+                  اطلب هذه الخدمة الآن
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Service Flip Card 3 -->
+          <div class="flip-card reveal" tabindex="0" role="button" aria-pressed="false">
+            <div class="flip-card-inner">
+              <div class="flip-face flip-front">
+                <div class="skill-icon skill-icon--gold">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+                </div>
+                <h3 data-i18n="srv3Title">المتاجر الإلكترونية</h3>
+                <p data-i18n="srv3Desc">متاجر إلكترونية متكاملة بعرض منتجات جذاب، سلة مشتريات سلسة، وإدارة طلبات فورية.</p>
+                <div class="flip-hint"><span>اضغط للتفاصيل</span><span>↻</span></div>
+              </div>
+              <div class="flip-face flip-back">
+                <div>
+                  <div class="flip-back-head">
+                    <span class="flip-back-title">أبرز ما يتم تنفيذه وتسليمه للعميل</span>
+                    <span class="flip-back-close" aria-hidden="true">عودة ↺</span>
+                  </div>
+                  <ul class="deliverables-list">
+                    <li>كتالوج منتجات وتصنيفات وعروض بواجهة شراء سريعة</li>
+                    <li>حفظ الطلبات في السحابة وإشعارات واتساب فورية للتأكيد</li>
+                    <li>خيارات دفع مرنة (InstaPay، فودافون كاش، دفع عند الاستلام)</li>
+                    <li>لوحة تحكم لإضافة المنتجات ومتابعة حالات الطلبات</li>
+                  </ul>
+                </div>
+                <button type="button" class="btn btn-gold btn-sm btn-block js-request-service" data-service="متجر إلكتروني">
+                  اطلب هذه الخدمة الآن
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Service Flip Card 4 -->
+          <div class="flip-card reveal" tabindex="0" role="button" aria-pressed="false">
+            <div class="flip-card-inner">
+              <div class="flip-face flip-front">
+                <div class="skill-icon">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="9"/><rect x="14" y="3" width="7" height="5"/><rect x="14" y="12" width="7" height="9"/><rect x="3" y="16" width="7" height="5"/></svg>
+                </div>
+                <h3 data-i18n="srv4Title">لوحات التحكم الإدارية</h3>
+                <p data-i18n="srv4Desc">لوحات تحكم تفاعلية لإدارة العملاء، الطلبات، التقارير، وصلاحيات الفريق في الوقت الفعلي.</p>
+                <div class="flip-hint"><span>اضغط للتفاصيل</span><span>↻</span></div>
+              </div>
+              <div class="flip-face flip-back">
+                <div>
+                  <div class="flip-back-head">
+                    <span class="flip-back-title">أبرز ما يتم تنفيذه وتسليمه للعميل</span>
+                    <span class="flip-back-close" aria-hidden="true">عودة ↺</span>
+                  </div>
+                  <ul class="deliverables-list">
+                    <li>دخول آمن عبر Firebase Auth للمالك وفريق الإدارة</li>
+                    <li>إدارة ديناميكية للمنتجات والطلبات والعملاء في الوقت الفعلي</li>
+                    <li>تقارير ذكية وتصدير البيانات ومتابعة الأداء اليومي</li>
+                    <li>حماية صارمة ضد الوصول غير المصرح به</li>
+                  </ul>
+                </div>
+                <button type="button" class="btn btn-gold btn-sm btn-block js-request-service" data-service="لوحة تحكم إدارية">
+                  اطلب هذه الخدمة الآن
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Service Flip Card 5 -->
+          <div class="flip-card reveal" tabindex="0" role="button" aria-pressed="false">
+            <div class="flip-card-inner">
+              <div class="flip-face flip-front">
+                <div class="skill-icon skill-icon--gold">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
+                </div>
+                <h3 data-i18n="srv5Title">تحسين الأداء والأمان</h3>
+                <p data-i18n="srv5Desc">تأمين قواعد البيانات وهيدرز الحماية، فحص الثغرات، واختبارات التحمل لرفع سرعة واستقرار موقعك.</p>
+                <div class="flip-hint"><span>اضغط للتفاصيل</span><span>↻</span></div>
+              </div>
+              <div class="flip-face flip-back">
+                <div>
+                  <div class="flip-back-head">
+                    <span class="flip-back-title">أبرز ما يتم تنفيذه وتسليمه للعميل</span>
+                    <span class="flip-back-close" aria-hidden="true">عودة ↺</span>
+                  </div>
+                  <ul class="deliverables-list">
+                    <li>مراجعة وصياغة قواعد Firestore Security Rules بدقة</li>
+                    <li>تأمين الهيدرز (HSTS, X-Frame-Options, CSP) وفحص الثغرات</li>
+                    <li>اختبارات ضغط وتحمل عبر k6 وتحسين سرعة التحميل</li>
+                    <li>تقرير أمني وهندسي شامل قبل وبعد التحسين</li>
+                  </ul>
+                </div>
+                <button type="button" class="btn btn-gold btn-sm btn-block js-request-service" data-service="تحسين الأداء والأمان">
+                  اطلب هذه الخدمة الآن
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         5. Work Process (4 Interactive Clickable Steps + Progress)
+         ========================================================= -->
+    <section class="section" id="process">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker section-kicker--gold" data-i18n="processKicker">منهجية التنفيذ</span>
+          <h2 class="section-title">
+            <span data-i18n="processTitle">مراحل العمل </span>
+            <span class="text-gradient" data-i18n="processTitleAccent">من الفكرة حتى الإطلاق</span>
+          </h2>
+          <p class="section-subtitle" data-i18n="processSubtitle">
+            اضغط على أي مرحلة لاستعراض مخرجاتها — خطوات واضحة تضمن لك شفافية كاملة وجودة عالية.
+          </p>
+        </div>
+
+        <div class="process-progress-track" aria-hidden="true">
+          <div class="process-progress-fill" id="processProgressFill"></div>
+        </div>
+
+        <div class="process-grid">
+          <article class="glass-card hover-lift process-step active-step reveal" data-step="1" tabindex="0" role="button">
+            <span class="step-num">01</span>
+            <h3 data-i18n="step1Title">تحليل المتطلبات</h3>
+            <p data-i18n="step1Desc">فهم دقيق لنشاطك وأهدافك وتحديد المزايا الأساسية والجدول الزمني والتكلفة بوضوح.</p>
+            <div class="step-output-tag">المخرج: خطة تنفيذ وعرض سعر واضح</div>
+          </article>
+
+          <article class="glass-card hover-lift process-step reveal" data-step="2" tabindex="0" role="button">
+            <span class="step-num">02</span>
+            <h3 data-i18n="step2Title">التصميم والهندسة</h3>
+            <p data-i18n="step2Desc">تصميم واجهات مريحة ومتجاوبة مع الموبايل وهندسة قاعدة البيانات وبنية الأمان.</p>
+            <div class="step-output-tag">المخرج: واجهات UI/UX وهيكلة Firestore</div>
+          </article>
+
+          <article class="glass-card hover-lift process-step reveal" data-step="3" tabindex="0" role="button">
+            <span class="step-num">03</span>
+            <h3 data-i18n="step3Title">التطوير والاختبار</h3>
+            <p data-i18n="step3Desc">كتابة كود نظيف ومُنظّم مع اختبارات وظيفية وأمنية واختبارات سرعة قبل الإطلاق.</p>
+            <div class="step-output-tag">المخرج: نظام مختبر بـ Playwright و k6</div>
+          </article>
+
+          <article class="glass-card hover-lift process-step reveal" data-step="4" tabindex="0" role="button">
+            <span class="step-num">04</span>
+            <h3 data-i18n="step4Title">النشر والتسليم والدعم</h3>
+            <p data-i18n="step4Desc">رفع المشروع على السحابة، تسليم كامل، تدريب سريع، ودعم فني مستمر بعد الإطلاق.</p>
+            <div class="step-output-tag">المخرج: إطلاق حي + تدريب + دعم مباشر</div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         6. FAQ Interactive Accordion
+         ========================================================= -->
+    <section class="section" id="faq">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker" data-i18n="faqKicker">الأسئلة الشائعة</span>
+          <h2 class="section-title">
+            <span data-i18n="faqTitle">إجابات واضحة على </span>
+            <span class="text-gradient" data-i18n="faqTitleAccent">أهم استفساراتك</span>
+          </h2>
+        </div>
+
+        <div class="faq-list reveal">
+          <div class="faq-item open">
+            <button type="button" class="faq-trigger" aria-expanded="true">
+              <span data-i18n="faq1Q">ما هي مدة تنفيذ الموقع أو النظام المخصص؟</span>
+              <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+            <div class="faq-body"><div class="faq-body-inner"><p data-i18n="faq1A">تختلف المدة حسب حجم المتطلبات؛ المواقع التعريفية تُنجز عادةً خلال 5 إلى 10 أيام، بينما الأنظمة السحابية المخصصة ولوحات التحكم تستغرق من أسبوعين إلى 5 أسابيع مع متابعة مستمرة لمراحل التقدم.</p></div></div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span data-i18n="faq2Q">هل السعر يشمل الاستضافة والدومين؟</span>
+              <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+            <div class="faq-body"><div class="faq-body-inner"><p data-i18n="faq2A">أساعدك في اختيار وربط أنسب استضافة سحابية (مثل Firebase Hosting) وربط الدومين الخاص بنشاطك مع شهادة SSL مجانية، ويمكن إدارتهما بحسابك الشخصي لضمان ملكيتك الكاملة.</p></div></div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span data-i18n="faq3Q">هل يمكن إجراء تعديلات أثناء العمل أو بعد التسليم؟</span>
+              <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+            <div class="faq-body"><div class="faq-body-inner"><p data-i18n="faq3A">نعم، تتضمن كل مرحلة مراجعة وتعديلات لضمان مطابقة المشروع لتوقعاتك بالكامل، كما تتوفر خطط تطوير وتوسعة مستقبلية عند رغبتك في إضافة مزايا جديدة.</p></div></div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span data-i18n="faq4Q">كيف يتم الدعم الفني بعد إطلاق المشروع؟</span>
+              <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+            <div class="faq-body"><div class="faq-body-inner"><p data-i18n="faq4A">أوفر دعماً فنياً مباشراً عبر واتساب لحل أي استفسار أو عطل طارئ بسرعة، بالإضافة إلى متابعة دورية لضمان استقرار النظام وتحديثه.</p></div></div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span data-i18n="faq5Q">ما هي طرق الدفع المتاحة؟</span>
+              <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+            <div class="faq-body"><div class="faq-body-inner"><p data-i18n="faq5A">تتوفر وسائل دفع مرنة تناسب السوق المصري والخليجي والعالمي: تحويل InstaPay، فودافون كاش، تحويل بنكي، أو الدفع عند التفعيل للباقات المؤهلة.</p></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         7. Contact & Freelance Platforms
+         ========================================================= -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker section-kicker--gold" data-i18n="contactKicker">تواصل معي وابدأ مشروعك</span>
+          <h2 class="section-title">
+            <span data-i18n="contactTitle">جاهز لتحويل فكرتك إلى </span>
+            <span class="text-gradient" data-i18n="contactTitleAccent">نظام سحابي ناجح؟</span>
+          </h2>
+          <p class="section-subtitle" data-i18n="contactSubtitle">
+            أرسل تفاصيل مشروعك عبر النموذج الذكي أو تواصل مباشرة عبر واتساب والبريد ومنصات العمل الحر.
+          </p>
+        </div>
+
+        <div class="glass-card contact-wrapper reveal">
+          <!-- Direct Contact + Freelance Platforms -->
+          <div>
+            <h3 style="font-size:1.25rem; font-weight:800;" data-i18n="contactDirectTitle">قنوات التواصل المباشر</h3>
+
+            <div class="contact-channels">
+              <a href="https://wa.me/201221589814" target="_blank" rel="noopener noreferrer" class="channel-card">
+                <span class="pillar-icon" style="background:rgba(34,197,94,0.14); border-color:rgba(34,197,94,0.4); color:#22C55E;">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.49 0 .14 5.35.14 11.92c0 2.1.55 4.15 1.59 5.96L0 24l6.29-1.65a11.87 11.87 0 0 0 5.77 1.47h.01c6.57 0 11.92-5.35 11.92-11.92 0-3.18-1.24-6.17-3.47-8.42Z"/></svg>
+                </span>
+                <div>
+                  <span class="channel-label" data-i18n="contactWhatsappLabel">واتساب مباشر</span>
+                  <span class="channel-val mono">01221589814</span>
+                </div>
+              </a>
+
+              <a href="mailto:ahmed2699ahmed@gmail.com" class="channel-card">
+                <span class="pillar-icon">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>
+                </span>
+                <div>
+                  <span class="channel-label" data-i18n="contactEmailLabel">البريد الإلكتروني</span>
+                  <span class="channel-val mono">ahmed2699ahmed@gmail.com</span>
+                </div>
+              </a>
+            </div>
+
+            <h4 style="font-size:0.98rem; font-weight:800; margin-top:1.5rem;" data-i18n="freelanceTitle">منصات العمل الحر وملفاتي التقنية</h4>
+            <div class="freelance-grid">
+              <a href="https://khamsat.com" target="_blank" rel="noopener noreferrer" class="platform-chip" aria-label="Khamsat">
+                <span>خمسات</span>
+              </a>
+              <a href="https://mostaql.com" target="_blank" rel="noopener noreferrer" class="platform-chip" aria-label="Mostaql">
+                <span>مستقل</span>
+              </a>
+              <a href="https://www.upwork.com" target="_blank" rel="noopener noreferrer" class="platform-chip mono" aria-label="Upwork">
+                <span>Upwork</span>
+              </a>
+              <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="platform-chip mono" aria-label="GitHub">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12Z"/></svg>
+                <span>GitHub</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Smart Project Inquiry Form -->
+          <form id="inquiryForm" class="form-grid" novalidate>
+            <div class="form-grid form-grid--2">
+              <div class="form-group">
+                <label for="inqName" data-i18n="formName">الاسم / اسم الشركة</label>
+                <input id="inqName" type="text" class="form-control" placeholder="مثال: أ. محمد — مطعم الأصالة" required />
+              </div>
+              <div class="form-group">
+                <label for="inqPhone" data-i18n="formPhone">رقم التواصل / الواتساب</label>
+                <input id="inqPhone" type="tel" class="form-control mono" placeholder="01xxxxxxxxx" required />
+              </div>
+            </div>
+
+            <div class="form-grid form-grid--2">
+              <div class="form-group">
+                <label for="inqType" data-i18n="formType">نوع المشروع</label>
+                <select id="inqType" class="form-control" required>
+                  <option value="">اختر نوع المشروع...</option>
+                  <option value="نظام سحابي مخصص (SaaS / POS / ERP)">نظام سحابي مخصص (SaaS / POS / ERP)</option>
+                  <option value="موقع شركة تعريفي">موقع شركة تعريفي</option>
+                  <option value="متجر إلكتروني">متجر إلكتروني</option>
+                  <option value="لوحة تحكم إدارية">لوحة تحكم إدارية</option>
+                  <option value="تحسين الأداء والأمان">تحسين الأداء والأمان</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="inqBudget" data-i18n="formBudget">الميزانية التقديرية</label>
+                <select id="inqBudget" class="form-control" required>
+                  <option value="">اختر الميزانية...</option>
+                  <option value="أقل من 5,000 ج.م">أقل من 5,000 ج.م</option>
+                  <option value="5,000 - 15,000 ج.م">5,000 - 15,000 ج.م</option>
+                  <option value="15,000 - 35,000 ج.م">15,000 - 35,000 ج.م</option>
+                  <option value="أكثر من 35,000 ج.م">أكثر من 35,000 ج.م</option>
+                  <option value="يُحدد بعد المناقشة">يُحدد بعد المناقشة</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="inqTimeline" data-i18n="formTimeline">المدة المتوقعة للتنفيذ</label>
+              <select id="inqTimeline" class="form-control" required>
+                <option value="">اختر المدة المتوقعة...</option>
+                <option value="خلال أسبوع (عاجل)">خلال أسبوع (عاجل)</option>
+                <option value="من أسبوعين إلى شهر">من أسبوعين إلى شهر</option>
+                <option value="من شهر إلى شهرين">من شهر إلى شهرين</option>
+                <option value="مرن حسب خطة العمل">مرن حسب خطة العمل</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="inqDetails" data-i18n="formDetails">تفاصيل الفكرة والمتطلبات</label>
+              <textarea id="inqDetails" class="form-control" placeholder="اشرح باختصار فكرة مشروعك وأهم المزايا المطلوبة..." required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-lg btn-block" id="inquirySubmitBtn" data-i18n="formSubmit">
+              إرسال الطلب وفتح واتساب مباشر
+            </button>
+            <div class="form-feedback" id="inquiryFeedback" role="status" aria-live="polite"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================
+       Footer & Secure Firebase Auth Admin Trigger
+       ========================================================= -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="brand" style="margin-bottom:0.7rem;">
+            <span class="brand-icon"><img src="assets/favicon.svg" alt="Ahmed Rabie" width="40" height="40" /></span>
+            <span class="brand-text">
+              <span class="brand-ar" data-i18n="brandAr">م. أحمد ربيع</span>
+              <span class="brand-en">Full-Stack &amp; Cloud Systems</span>
+            </span>
+          </div>
+          <p style="color:var(--text-muted); font-size:0.9rem; max-width:380px;" data-i18n="footerDesc">
+            هندسة وتطوير الأنظمة السحابية والمواقع عالية الأداء لأصحاب المشاريع والشركات.
+          </p>
+        </div>
+
+        <ul class="footer-links">
+          <li><a href="#home" data-i18n="navHome">الرئيسية</a></li>
+          <li><a href="#about" data-i18n="navAbout">عنّي والمهارات</a></li>
+          <li><a href="#store" data-i18n="navStore">نظام مِيزان</a></li>
+          <li><a href="#services" data-i18n="navServices">الخدمات</a></li>
+          <li><a href="#faq" data-i18n="navFaq">الأسئلة الشائعة</a></li>
+        </ul>
+
+        <a href="https://wa.me/201221589814" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp">
+          WhatsApp: <span class="mono">01221589814</span>
+        </a>
+      </div>
+
+      <div class="footer-bottom">
+        <span data-i18n="footerCopy">© 2026 جميع الحقوق محفوظة — م. أحمد ربيع.</span>
+        <button type="button" class="dev-signature" id="devSignatureBtn" data-i18n="footerSig">
+          تطوير وتصميم: م. أحمد ربيع
+        </button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp FAB -->
+  <a href="https://wa.me/201221589814" target="_blank" rel="noopener noreferrer" class="whatsapp-fab" aria-label="WhatsApp 01221589814">
+    <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor"><path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.49 0 .14 5.35.14 11.92c0 2.1.55 4.15 1.59 5.96L0 24l6.29-1.65a11.87 11.87 0 0 0 5.77 1.47h.01c6.57 0 11.92-5.35 11.92-11.92 0-3.18-1.24-6.17-3.47-8.42Z"/></svg>
+  </a>
+
+  <!-- =========================================================
+       MODAL 1: Smart Checkout Modal
+       ========================================================= -->
+  <div class="modal-backdrop" id="checkoutModal" role="dialog" aria-modal="true" aria-labelledby="checkoutTitle">
+    <div class="modal-panel">
+      <div class="modal-header">
+        <h2 class="modal-title" id="checkoutTitle" data-i18n="checkoutTitle">إتمام حجز وطلب النظام</h2>
+        <button type="button" class="modal-close" data-close-modal="checkoutModal" aria-label="إغلاق">×</button>
+      </div>
+
+      <div id="checkoutFormWrap">
+        <div class="order-summary-box">
+          <div>
+            <span class="order-summary-system" id="coSystemName">—</span>
+            <span class="order-summary-plan" id="coPlanName">—</span>
+          </div>
+          <span class="order-summary-price" id="coPlanPrice">—</span>
+        </div>
+
+        <form id="checkoutForm" class="form-grid" novalidate>
+          <div class="form-group">
+            <label for="coFullName" data-i18n="coFullName">الاسم الكامل</label>
+            <input id="coFullName" type="text" class="form-control" required />
+          </div>
+          <div class="form-group">
+            <label for="coCompany" data-i18n="coCompany">اسم الشركة / المطعم / النشاط</label>
+            <input id="coCompany" type="text" class="form-control" required />
+          </div>
+          <div class="form-group">
+            <label for="coWhatsapp" data-i18n="coWhatsapp">رقم الواتساب للتفعيل</label>
+            <input id="coWhatsapp" type="tel" class="form-control mono" placeholder="01xxxxxxxxx" required />
+          </div>
+          <div class="form-group">
+            <label data-i18n="coPayment">طريقة الدفع المفضلة</label>
+            <div class="payment-options">
+              <div class="payment-option"><input type="radio" id="payInstapay" name="paymentMethod" value="تحويل InstaPay" checked /><label for="payInstapay">InstaPay</label></div>
+              <div class="payment-option"><input type="radio" id="payVodafone" name="paymentMethod" value="فودافون كاش" /><label for="payVodafone">فودافون كاش</label></div>
+              <div class="payment-option"><input type="radio" id="payActivation" name="paymentMethod" value="دفع عند التفعيل" /><label for="payActivation">عند التفعيل</label></div>
+            </div>
+          </div>
+          <button type="submit" class="btn btn-primary btn-lg btn-block" id="checkoutSubmitBtn" data-i18n="coSubmit">تأكيد الطلب وإصدار رقم الحجز</button>
+        </form>
+      </div>
+
+      <div id="checkoutSuccessWrap" class="order-success" hidden>
+        <div class="success-icon">
+          <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+        </div>
+        <h3 style="font-size:1.3rem; font-weight:800; margin-bottom:0.35rem;" data-i18n="coSuccessTitle">تم تسجيل طلبك بنجاح!</h3>
+        <p style="color:var(--text-muted); font-size:0.93rem;" data-i18n="coSuccessDesc">احتفظ برقم الطلب التالي، ثم اضغط على زر الواتساب لإرسال التفاصيل وتأكيد التفعيل الفوري:</p>
+        <div class="order-code-box" id="orderCodeDisplay">ORD-2026-0000</div>
+        <div style="display:flex; flex-direction:column; gap:0.7rem;">
+          <a id="orderWhatsappLink" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp btn-lg btn-block" data-i18n="coWhatsappBtn">تأكيد التفعيل الفوري عبر واتساب (01221589814)</a>
+          <button type="button" class="btn btn-glass btn-block" data-close-modal="checkoutModal" data-i18n="coBackBtn">العودة إلى الموقع</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       MODAL 2: Secure Firebase Auth Admin Gate (Zero Hardcoded Passwords)
+       ========================================================= -->
+  <div class="modal-backdrop" id="adminGateModal" role="dialog" aria-modal="true" aria-labelledby="adminGateTitle">
+    <div class="modal-panel modal-panel--narrow">
+      <div class="modal-header">
+        <h2 class="modal-title" id="adminGateTitle" data-i18n="adminGateTitle">تسجيل دخول المطور (Firebase Auth)</h2>
+        <button type="button" class="modal-close" data-close-modal="adminGateModal" aria-label="إغلاق">×</button>
+      </div>
+
+      <p style="font-size:0.86rem; color:var(--text-muted); margin-bottom:1rem;" data-i18n="adminGateNote">
+        الوصول مقصور حصرياً على حساب المالك المُصرّح به عبر Firebase Authentication دون أي كلمات مرور محفوظة في الواجهة.
+      </p>
+
+      <div id="adminConfigNotice" hidden style="padding:0.75rem; border-radius:10px; background:var(--gold-soft); border:1px solid var(--border-gold); color:var(--gold-light); font-size:0.82rem; margin-bottom:1rem;">
+        ملاحظة: أضف مفاتيح Firebase الحقيقية في <span class="mono">js/firebase-config.js</span> لتفعيل تسجيل الدخول السحابي.
+      </div>
+
+      <button type="button" class="btn btn-glass btn-block" id="adminGoogleBtn" style="margin-bottom:1rem;">
+        <svg width="18" height="18" viewBox="0 0 24 24"><path fill="#4285F4" d="M23.5 12.27c0-.85-.08-1.67-.22-2.45H12v4.64h6.46a5.52 5.52 0 0 1-2.4 3.62v3h3.88c2.27-2.09 3.56-5.17 3.56-8.81Z"/><path fill="#34A853" d="M12 24c3.24 0 5.95-1.07 7.94-2.91l-3.88-3c-1.07.72-2.45 1.15-4.06 1.15-3.12 0-5.77-2.11-6.72-4.95H1.27v3.1A12 12 0 0 0 12 24Z"/><path fill="#FBBC05" d="M5.28 14.29A7.2 7.2 0 0 1 4.9 12c0-.79.14-1.56.38-2.29V6.61H1.27A12 12 0 0 0 0 12c0 1.94.46 3.77 1.27 5.39l4.01-3.1Z"/><path fill="#EA4335" d="M12 4.75c1.76 0 3.34.61 4.58 1.8l3.44-3.44C17.95 1.19 15.24 0 12 0A12 12 0 0 0 1.27 6.61l4.01 3.1C6.23 6.86 8.88 4.75 12 4.75Z"/></svg>
+        <span data-i18n="adminGoogleBtn">تسجيل الدخول بحساب Google</span>
+      </button>
+
+      <div style="text-align:center; font-size:0.8rem; color:var(--text-muted); margin-bottom:0.85rem;" data-i18n="adminOrEmail">أو بالبريد الإلكتروني وكلمة المرور</div>
+
+      <form id="adminEmailForm" class="form-grid" novalidate>
+        <div class="form-group">
+          <label for="adminEmailInput" data-i18n="adminEmailLabel">البريد الإلكتروني للمالك</label>
+          <input id="adminEmailInput" type="email" class="form-control mono" placeholder="ahmed2699ahmed@gmail.com" autocomplete="username" required />
+        </div>
+        <div class="form-group">
+          <label for="adminPassInput" data-i18n="adminPassLabel">كلمة المرور</label>
+          <input id="adminPassInput" type="password" class="form-control mono" autocomplete="current-password" required />
+        </div>
+        <p id="adminAuthError" style="color:var(--rose); font-size:0.84rem; display:none;"></p>
+        <button type="submit" class="btn btn-primary btn-block" data-i18n="adminLoginBtn">دخول آمن إلى لوحة التحكم</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       MODAL 3: Developer Admin Dashboard
+       ========================================================= -->
+  <div class="modal-backdrop" id="adminDashboardModal" role="dialog" aria-modal="true" aria-labelledby="adminDashTitle">
+    <div class="modal-panel modal-panel--wide">
+      <div class="modal-header">
+        <div>
+          <h2 class="modal-title" id="adminDashTitle">لوحة تحكم المالك — م. أحمد ربيع</h2>
+          <p class="mono" style="font-size:0.78rem; color:var(--accent);" id="adminUserBadge">ahmed2699ahmed@gmail.com</p>
+        </div>
+        <div style="display:flex; gap:0.5rem;">
+          <button type="button" class="btn btn-danger btn-sm" id="adminSignOutBtn">خروج</button>
+          <button type="button" class="modal-close" data-close-modal="adminDashboardModal" aria-label="إغلاق">×</button>
+        </div>
+      </div>
+
+      <div class="admin-toolbar">
+        <div class="admin-tabs">
+          <button type="button" class="admin-tab active" data-admin-tab="orders">الطلبات (<span id="ordersCount">0</span>)</button>
+          <button type="button" class="admin-tab" data-admin-tab="inquiries">المشاريع الخاصة (<span id="inquiriesCount">0</span>)</button>
+          <button type="button" class="admin-tab" data-admin-tab="projects">إدارة المشاريع (<span id="projectsCount">0</span>)</button>
+        </div>
+        <button type="button" class="btn btn-glass btn-sm" id="adminRefreshBtn">تحديث</button>
+      </div>
+
+      <div id="adminTab-orders">
+        <div class="admin-table-wrap">
+          <table class="admin-table">
+            <thead>
+              <tr><th>رقم الطلب</th><th>العميل</th><th>النظام والباقة</th><th>الدفع / واتساب</th><th>التاريخ</th><th>الحالة</th><th>إجراء</th></tr>
+            </thead>
+            <tbody id="adminOrdersBody"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <div id="adminTab-inquiries" hidden>
+        <div class="admin-table-wrap">
+          <table class="admin-table">
+            <thead>
+              <tr><th>العميل / الهاتف</th><th>النوع</th><th>الميزانية / المدة</th><th>التفاصيل</th><th>التاريخ</th><th>الحالة</th><th>إجراء</th></tr>
+            </thead>
+            <tbody id="adminInquiriesBody"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <div id="adminTab-projects" hidden>
+        <div style="display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:0.75rem; margin-bottom:1rem;">
+          <span style="font-size:0.88rem; color:var(--text-muted);">جميع الأنظمة المعروضة في الموقع تُدار من هنا بالكامل عبر Cloud Firestore</span>
+          <button type="button" class="btn btn-gold btn-sm" id="seedMizanBtn">
+            ★ تهيئة / إضافة نظام مِيزان (MIZAN OS) تلقائياً
+          </button>
+        </div>
+
+        <form id="addProjectForm" class="glass-card" style="padding:1.25rem; margin-bottom:1.15rem;">
+          <div style="display:flex; align-items:center; justify-content:space-between; margin-bottom:0.9rem;">
+            <h3 style="font-size:1.02rem;" id="projFormHeading">إضافة مشروع / نظام جديد (Firestore)</h3>
+            <button type="button" class="btn btn-glass btn-sm" id="projCancelEditBtn" hidden>إلغاء التعديل</button>
+          </div>
+          <input type="hidden" id="projEditId" value="" />
+          <div class="form-grid form-grid--2">
+            <div class="form-group">
+              <label for="projTitleAr">اسم المشروع بالعربية</label>
+              <input id="projTitleAr" type="text" class="form-control" placeholder="مثال: نظام إدارة العيادات السحابي" required />
+            </div>
+            <div class="form-group">
+              <label for="projTitleEn">اسم المشروع بالإنجليزية</label>
+              <input id="projTitleEn" type="text" class="form-control mono" placeholder="e.g., Cloud Clinic Management System" required />
+            </div>
+            <div class="form-group">
+              <label for="projCategory">التصنيف</label>
+              <select id="projCategory" class="form-control" required>
+                <option value="نظام سحابي (Cloud SaaS)">نظام سحابي (Cloud SaaS)</option>
+                <option value="موقع شركة تعريفي">موقع شركة تعريفي</option>
+                <option value="متجر إلكتروني">متجر إلكتروني</option>
+                <option value="لوحة تحكم إدارية">لوحة تحكم إدارية</option>
+                <option value="تطبيق ويب مخصص">تطبيق ويب مخصص</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="projStatus">حالة المشروع</label>
+              <select id="projStatus" class="form-control" required>
+                <option value="مكتمل ومنشور">مكتمل ومنشور</option>
+                <option value="متاح للطلب والتخصيص">متاح للطلب والتخصيص</option>
+                <option value="نسخة تجريبية">نسخة تجريبية</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="projTags">التقنيات المستخدمة (مفصولة بفاصلة)</label>
+              <input id="projTags" type="text" class="form-control mono" placeholder="HTML5, CSS3, ES6+, Firebase" />
+            </div>
+            <div class="form-group">
+              <label for="projDemoUrl">رابط المعاينة الحية (اختياري)</label>
+              <input id="projDemoUrl" type="url" class="form-control mono" placeholder="https://mizan-os-system.web.app" />
+            </div>
+          </div>
+
+          <div class="form-grid form-grid--2" style="margin-top:0.85rem;">
+            <div class="form-group">
+              <label for="projPrice">السعر العام (للمشاريع العادية)</label>
+              <input id="projPrice" type="text" class="form-control" placeholder="عرض سعر مخصص" />
+            </div>
+            <div class="form-group" style="justify-content:flex-end;">
+              <label style="display:flex; align-items:center; gap:0.55rem; cursor:pointer; min-height:46px;">
+                <input id="projIsFeatured" type="checkbox" style="width:18px; height:18px;" />
+                <span>عرض كمنتج رئيسي مميز (بباقات اشتراك ثلاثية)</span>
+              </label>
+            </div>
+          </div>
+
+          <!-- Optional 3-Tier Pricing Inputs (used for MIZAN OS / Featured Systems) -->
+          <div id="projTiersBox" class="form-grid" style="margin-top:0.85rem; padding:0.9rem; border-radius:12px; background:var(--bg-input); border:1px solid var(--border-gold);" hidden>
+            <strong style="font-size:0.88rem; color:var(--gold-light);">أسعار الباقات الثلاث (ج.م)</strong>
+            <div class="form-grid form-grid--2" style="grid-template-columns:repeat(auto-fit, minmax(160px, 1fr));">
+              <div class="form-group">
+                <label for="projMonthlyPrice">الباقة الشهرية</label>
+                <input id="projMonthlyPrice" type="text" class="form-control mono" placeholder="850" />
+              </div>
+              <div class="form-group">
+                <label for="projAnnualPrice">الباقة السنوية</label>
+                <input id="projAnnualPrice" type="text" class="form-control mono" placeholder="7,500" />
+              </div>
+              <div class="form-group">
+                <label for="projLifetimePrice">ترخيص مدى الحياة</label>
+                <input id="projLifetimePrice" type="text" class="form-control mono" placeholder="16,500" />
+              </div>
+            </div>
+          </div>
+
+          <div class="form-group" style="margin-top:0.85rem;">
+            <label for="projDesc">وصف المشروع</label>
+            <textarea id="projDesc" class="form-control" style="min-height:76px;" placeholder="اشرح باختصار فكرة المشروع والمشكلة التي يحلها..." required></textarea>
+          </div>
+          <div class="form-group" style="margin-top:0.75rem;">
+            <label for="projFeatures">المميزات الرئيسية (ميزة في كل سطر — اختياري)</label>
+            <textarea id="projFeatures" class="form-control" style="min-height:72px;" placeholder="مزامنة سحابية لحظية&#10;تعدد الموظفين والصلاحيات"></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary" id="projSubmitBtn" style="margin-top:0.95rem;">حفظ ونشر المشروع في الموقع</button>
+        </form>
+
+        <div class="admin-table-wrap">
+          <table class="admin-table">
+            <thead><tr><th>المشروع (AR / EN)</th><th>التصنيف / النوع</th><th>الظهور للزوار</th><th>التحكم</th></tr></thead>
+            <tbody id="adminProjectsBody"></tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       MODAL 4: 3D Photo Lightbox Modal (Top Priority z-index: 99999)
+       ========================================================= -->
+  <div class="modal-backdrop" id="photoLightboxModal" onclick="if (event.target === this) window.closePhotoLightbox()" role="dialog" aria-modal="true" aria-labelledby="lightboxTitle">
+    <div class="modal-panel lightbox-panel showcase-3d" onclick="event.stopPropagation()" data-tilt-3d data-tilt-max="10">
+      <div class="modal-header" style="margin-bottom:1rem; padding-bottom:0.75rem;">
+        <span class="badge badge-gold">3D Portrait View</span>
+        <button type="button" class="modal-close" onclick="window.closePhotoLightbox()" aria-label="إغلاق">×</button>
+      </div>
+      <div class="lightbox-photo-stage">
+        <div class="lightbox-photo-frame">
+          <img src="ahmed-rabie.jpg?v=7" alt="م. أحمد ربيع — مهندس برمجيات ومطور أنظمة سحابية متكاملة" loading="lazy" decoding="async" />
+        </div>
+      </div>
+      <h2 class="lightbox-name" id="lightboxTitle">م. أحمد ربيع</h2>
+      <p class="lightbox-role">مهندس برمجيات ومطور أنظمة سحابية متكاملة</p>
+      <p class="mono" style="font-size:0.76rem; color:var(--text-muted); margin-bottom:1rem;">Full-Stack &amp; Cloud Systems Architect</p>
+      <button type="button" class="btn btn-outline-accent btn-block" onclick="window.closePhotoLightbox()">
+        إغلاق المعاينة (×)
+      </button>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <!-- Instant Global Lightbox Controller (Zero-Delay Click Response) -->
+  <script>
+    window.openPhotoLightbox = function (e) {
+      if (e) {
+        e.preventDefault();
+        e.stopPropagation();
+      }
+      var modal = document.getElementById('photoLightboxModal');
+      if (!modal) return;
+      modal.classList.add('open');
+      document.body.style.overflow = 'hidden';
+    };
+    window.closePhotoLightbox = function () {
+      var modal = document.getElementById('photoLightboxModal');
+      if (!modal) return;
+      modal.classList.remove('open');
+      if (!document.querySelector('.modal-backdrop.open')) {
+        document.body.style.overflow = '';
+      }
+    };
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape') window.closePhotoLightbox();
+    });
+  </script>
+  <script type="module" src="js/app.js?v=7"></script>
+</body>
+</html>
